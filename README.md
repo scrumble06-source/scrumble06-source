@@ -2,7 +2,7 @@
 
 ### Future Python Developer | Always two steps ahead.
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=scrumble06-source&label=Profile views&color=0e75b6&style=flat" alt="scrumble06-source" /> </p>
+
 
 - 🔭 I'm currently working on **Console games & algorithms in Python**
 
